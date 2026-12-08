@@ -50,7 +50,7 @@ Low disk space is one of the most impactful and preventable faults in a managed 
 
 Open File Explorer and navigate to This PC. Observe the Local Disk C: tile. The free space value and the colour of the storage bar provide an immediate indication of severity. A red bar indicates Windows has flagged the drive as critically low.
 
-![01 Local disk low space](images/01-low-disk-space-before.jpeg)
+![01 Local disk low space](01-low-disk-space-before.jpeg)
 
 
 Pre-cleanup values recorded:
@@ -68,7 +68,7 @@ Pre-cleanup values recorded:
 
 Navigate to **Settings → System → Storage** to see a full breakdown of what is consuming space on the drive. This view gives category-level detail that File Explorer does not provide and it identifies the largest target for cleanup without requiring manual investigation.
 
-![02 storage settings](images/02-windows-storage-breakdown.jpeg)
+![02 storage settings](02-windows-storage-breakdown.jpeg)
 
 
 Storage breakdown at pre-cleanup baseline:
@@ -90,7 +90,7 @@ Total used - 58.9 GB (Out of 63.0 GB)
 
 Open Disk Cleanup by pressing **Windows + R**, typing `cleanmgr` and pressing Enter. Select drive C: if prompted. Allow the tool to calculate the files available for removal.
 
-![03 Disk clean up](images/03-disk-cleanup-options.jpeg)
+![03 Disk clean up](03-disk-cleanup-options.jpeg)
 
 > The Disk Cleanup tool is showing a relatively small amount in this run (23.0 MB) because the primary 30 GB of temporary files identified in Settings Storage was largely cleared through a different path earlier in the cleanup process. Disk Cleanup supplements rather than replaces the Settings Storage cleanup for large temporary file accumulations.
 
@@ -104,7 +104,7 @@ Open Disk Cleanup by pressing **Windows + R**, typing `cleanmgr` and pressing En
 
 When Recycle Bin is selected in Disk Cleanup and OK is clicked, Windows presents a confirmation dialog before permanently deleting the contents. Read the prompt before confirming.
 
-![04 empty recycle bin](images/04-recycle-bin-deletion-confirmation.jpeg)
+![04 empty recycle bin](04-recycle-bin-deletion-confirmation.jpeg)
 
 > Once Yes is clicked, the files cannot be recovered through normal Windows means.
 
@@ -116,7 +116,7 @@ When Recycle Bin is selected in Disk Cleanup and OK is clicked, Windows presents
 
 After the cleanup operations are complete, return to File Explorer → This PC and observe the updated free space value on Local Disk C:.
 
-![05 storage after cleaned](images/05-disk-space-after-cleanup.jpeg)
+![05 storage after cleaned](05-disk-space-after-cleanup.jpeg)
 
 Post-cleanup values recorded:
 
@@ -144,7 +144,7 @@ For a help desk technician, the ability to look at two seemingly unrelated appli
 
 ## Help Desk Ticket Note
 
-See [`TICKET-0078-disk-cleanup.md`](./TICKET-0078-disk-cleanup.md) in this repository folder.
+See [`TICKET-0078-disk-cleanup.md`](disk-cleanup.md) in this repository folder.
 
 ---
 
